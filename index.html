@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Akanksha | .NET Developer</title>
   <meta charset="UTF-8">
+  <title>Akanksha | .NET Developer</title>
 
   <style>
     * {
@@ -18,7 +18,7 @@
       scroll-behavior: smooth;
     }
 
-    /* NAV BAR */
+    /* NAVBAR */
     nav {
       position: fixed;
       top: 0;
@@ -26,6 +26,7 @@
       background: black;
       padding: 15px 0;
       z-index: 1000;
+      border-bottom: 1px solid #222;
     }
 
     nav ul {
@@ -48,21 +49,69 @@
     /* SECTIONS */
     section {
       min-height: 100vh;
-      padding: 120px 80px; /* nav space */
+      padding: 120px 80px;
       display: flex;
       flex-direction: column;
       justify-content: center;
     }
 
-    h1 { font-size: 48px; }
-    h2 { font-size: 32px; color: #00ffff; margin-bottom: 15px; }
-    p  { font-size: 18px; line-height: 1.6; }
+    h1 {
+      font-size: 48px;
+    }
+
+    h2 {
+      font-size: 32px;
+      color: #00ffff;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    /* PROJECTS */
+    .projects-container {
+      display: flex;
+      gap: 30px;
+      margin-top: 30px;
+    }
+
+    .project-card {
+      background: #111;
+      padding: 30px;
+      width: 300px;
+      border-radius: 10px;
+      border: 1px solid #333;
+      transition: 0.3s;
+    }
+
+    .project-card:hover {
+      border-color: #00ffff;
+      transform: translateY(-5px);
+    }
+
+    .project-card h3 {
+      color: #00ffff;
+      margin-bottom: 10px;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      section {
+        padding: 120px 30px;
+      }
+
+      .projects-container {
+        flex-direction: column;
+      }
+    }
   </style>
 </head>
 
 <body>
 
-<!-- NAVIGATION -->
+<!-- NAVBAR -->
 <nav>
   <ul>
     <li><a href="#home">Home</a></li>
@@ -101,10 +150,26 @@
 <!-- PROJECTS -->
 <section id="projects">
   <h2>Projects</h2>
-  <p>
-    Student Management System – ASP.NET MVC<br>
-    Employee Management Web API – ASP.NET Core Web API
-  </p>
+
+  <div class="projects-container">
+
+    <div class="project-card">
+      <h3>Student Management System</h3>
+      <p>
+        ASP.NET MVC application with CRUD operations,
+        SQL Server and Entity Framework.
+      </p>
+    </div>
+
+    <div class="project-card">
+      <h3>Employee Management Web API</h3>
+      <p>
+        ASP.NET Core Web API with JWT authentication
+        and SQL Server database.
+      </p>
+    </div>
+
+  </div>
 </section>
 
 <!-- CONTACT -->
