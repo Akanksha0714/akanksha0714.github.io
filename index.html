@@ -3,29 +3,84 @@
 <head>
   <title>Akanksha | .NET Developer</title>
   <meta charset="UTF-8">
+
   <style>
-    body {
+    * {
       margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
       font-family: Arial, sans-serif;
       background: black;
       color: white;
+      scroll-behavior: smooth;
     }
+
+    /* NAV BAR */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: black;
+      padding: 15px 0;
+      z-index: 1000;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-size: 16px;
+    }
+
+    nav ul li a:hover {
+      color: #00ffff;
+    }
+
+    /* SECTIONS */
     section {
       min-height: 100vh;
-      padding: 80px;
+      padding: 120px 80px; /* nav space */
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
     }
+
     h1 { font-size: 48px; }
-    h2 { font-size: 32px; }
+    h2 { font-size: 32px; color: #00ffff; margin-bottom: 15px; }
+    p  { font-size: 18px; line-height: 1.6; }
   </style>
 </head>
+
 <body>
 
-<section>
+<!-- NAVIGATION -->
+<nav>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HOME -->
+<section id="home">
   <h1>Akanksha</h1>
   <h2>Fresher .NET Developer</h2>
 </section>
 
-<section>
+<!-- ABOUT -->
+<section id="about">
   <h2>About Me</h2>
   <p>
     I am a Fresher .NET Developer with hands-on experience in
@@ -33,7 +88,8 @@
   </p>
 </section>
 
-<section>
+<!-- SKILLS -->
+<section id="skills">
   <h2>Skills</h2>
   <p>
     C#, ASP.NET MVC, ASP.NET Core Web API,<br>
@@ -42,7 +98,8 @@
   </p>
 </section>
 
-<section>
+<!-- PROJECTS -->
+<section id="projects">
   <h2>Projects</h2>
   <p>
     Student Management System – ASP.NET MVC<br>
@@ -50,7 +107,8 @@
   </p>
 </section>
 
-<section>
+<!-- CONTACT -->
+<section id="contact">
   <h2>Contact</h2>
   <p>
     Email: your-email@gmail.com<br>
